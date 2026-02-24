@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+zhipuai
+pydantic
+pandas
+langchain-community
+langchain-core
+faiss-cpu
+pypdf
+openpyxl
